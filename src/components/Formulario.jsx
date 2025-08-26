@@ -9,7 +9,7 @@ const Formulario = () => {
         <Row>
           <Col sm={4} md={12}>
             <Form.Group className="mb-3" controlId="formBasicEmail">
-              <Form.Label>Ubicacion</Form.Label>
+              <Form.Label className="text-white">Ubicación</Form.Label>
               <Form.Control type="text" placeholder="ingrese una ubicacion" />
               <Form.Text className="text-muted">
                 We'll never share your email with anyone else.
@@ -18,7 +18,7 @@ const Formulario = () => {
           </Col>
           <Col sm={4} md={12}>
             <Form.Group className="mb-3" controlId="formBasicEmail">
-              <Form.Label>País</Form.Label>
+              <Form.Label className="text-white">País</Form.Label>
               <Form.Control type="text" placeholder="ingrese un pais" />
               <Form.Text className="text-muted">
                 We'll never share your email with anyone else.
