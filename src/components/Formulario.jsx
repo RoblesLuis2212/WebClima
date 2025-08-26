@@ -1,9 +1,9 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Button from "react-bootstrap/Button";
 import { Form, Row, Col } from "react-bootstrap";
 import { useForm } from "react-hook-form";
 
-const Formulario = () => {
+const Formulario = ({ onBuscar }) => {
   const {
     register,
     handleSubmit,
@@ -11,12 +11,10 @@ const Formulario = () => {
     formState: { errors },
   } = useForm();
 
-  const [datosClima, setDatosClima] = useState({});
-
   const postValidaciones = (data) => {
+    onBuscar(data.ubicacion, data.pais);
     console.log(data);
   };
-
   return (
     <>
       <Form onSubmit={handleSubmit(postValidaciones)}>
