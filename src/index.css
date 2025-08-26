@@ -13,3 +13,25 @@ main{
 .cardClima{
   background-color: #0A5CA5;
 }
+.buttonForm{
+  background-color: #FFD700 !important;
+  width: 280px !important;
+  color: black !important;
+  position: relative;
+  left: 55px;
+  padding: 8px !important;
+}
+/*Media query para dispositivos large*/
+@media(min-width: 1200px){
+  .buttonForm{
+    width: 700px !important;
+    left: 200px;
+  }
+}
+/*Media query para tablets*/
+@media(min-width: 768px) and (max-width: 991px){
+  .buttonForm{
+    width: 400px !important;
+    left: 180px;
+  }
+}

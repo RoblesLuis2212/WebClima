@@ -59,7 +59,7 @@ const Formulario = ({ onBuscar }) => {
               </Form.Text>
             </Form.Group>
           </Col>
-          <Button variant="primary" type="submit">
+          <Button variant="primary" type="submit" className="mb-3 buttonForm">
             consultar
           </Button>
         </Row>

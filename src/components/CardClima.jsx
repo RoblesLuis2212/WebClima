@@ -39,8 +39,8 @@ const CardClima = () => {
               : "0°C"}
           </strong>
         </p>
+        <Formulario onBuscar={consultarAPI}></Formulario>
       </section>
-      <Formulario onBuscar={consultarAPI}></Formulario>
     </>
   );
 };
